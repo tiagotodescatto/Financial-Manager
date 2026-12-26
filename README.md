@@ -4,7 +4,9 @@
 
 **Enter your monthly net salary and get a budget plan based on the 50/30/20 rule.**
 
-[Live demo](https://tiagotodescatto.github.io/financial-manager/) · [Report a bug](https://github.com/tiagotodescatto/financial-manager/issues)
+<img width="1920" height="1080" alt="Captura de tela 2026-12-26 173455" src="https://github.com/user-attachments/assets/2d226b96-f5c6-4b94-80b9-e839a3d11aba" />
+
+[Report a bug](https://github.com/tiagotodescatto/financial-manager/issues)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
